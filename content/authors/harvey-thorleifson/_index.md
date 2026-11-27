@@ -41,9 +41,12 @@ email: ""
 user_groups:
 - Chair
 ---
-Harvey Thorleifson has been Director of the Minnesota Geological Survey, in the USA, since 2003. He is the Mapping Committee chair for the Association of American State Geologists, and a member of the US National Geospatial Advisory Committee. He was a member of the National Academy panel that prepared a report on the international role of the US Geological Survey, and a member of the team that launched OneGeology.
+Harvey Thorleifson is a University of Minnesota Professor. He has been Chair of IUGS-CGI since 2020, and President of Deep-time Digital Earth (DDE) since 2024.
+
+He was Director of the Minnesota Geological Survey, in the USA, from 2003 to 2023. He was Mapping Committee chair for the Association of American State Geologists, and a member of the US National Geospatial Advisory Committee. He was a member of the National Academy panel that prepared a report on the international role of the US Geological Survey, and a member of the team that launched OneGeology.
 
 Harvey was 2012–2013 President of the Association of American State Geologists (AASG), 2004–2006 President of what is now the Canadian Federation of Earth Sciences, and 2003–2004 President of the Geological Association of Canada. From 1986 to 2003, he was a Geological Survey of Canada research scientist. He holds a Ph.D. from the University of Colorado.
+
 
 Contact details
 ===============
