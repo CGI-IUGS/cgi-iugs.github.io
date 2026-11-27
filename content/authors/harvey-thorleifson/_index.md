@@ -10,8 +10,8 @@ role: "Professor, University of Minnesota"
 
 # Organizations/Affiliations
 organizations:
-- name: "Minnesota Geological Survey"
-  url: "https://www.mngs.umn.edu/"
+- name: "University of Minnesota"
+  url: "[https://www.mngs.umn.edu/](https://twin-cities.umn.edu/)"
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -52,21 +52,9 @@ Contact details
 ===============
 
 Harvey Thorleifson Ph.D., P.Geo., D.Sc
-
-Director, Minnesota Geological Survey
-
-State Geologist of Minnesota
-
-Professor, Department of Earth Sciences
-
+Professor, Department of Earth and Environmental Sciences
 College of Science and Engineering
-
 University of Minnesota
-
-2609 West Territorial Road
-
-St Paul MN 55114-1009
-
+St Paul MN 55455 
 USA
 
-Telephone: +1 612-626-2150
