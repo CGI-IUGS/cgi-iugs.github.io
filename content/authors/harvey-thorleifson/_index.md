@@ -52,9 +52,13 @@ Contact details
 ===============
 
 Harvey Thorleifson Ph.D., P.Geo., D.Sc
+
 Professor, Department of Earth and Environmental Sciences
+
 College of Science and Engineering
+
 University of Minnesota
+
 St Paul MN 55455 
 USA
 
